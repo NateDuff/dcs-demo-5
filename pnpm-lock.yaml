@@ -52,8 +52,8 @@ importers:
         specifier: ^19.0.0
         version: 19.2.21(@angular/compiler@19.2.21)(typescript@5.6.3)
       '@duffcloudservices/cms-angular':
-        specifier: ^0.1.1
-        version: 0.1.1(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@19.2.21(@angular/animations@19.2.21(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))
+        specifier: ^0.4.4
+        version: 0.4.4(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@19.2.21(@angular/animations@19.2.21(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))
       '@types/node':
         specifier: ^22.0.0
         version: 22.19.17
@@ -781,16 +781,16 @@ packages:
     resolution: {integrity: sha512-4B4OijXeVNOPZlYA2oEwWOTkzyltLao+xbotHQeqN++Rv27Y6s818+n2Qkp8q+Fxhn0t/5lA5X1Mxktud8eayQ==}
     engines: {node: '>=14.17.0'}
 
-  '@duffcloudservices/cms-angular@0.1.1':
-    resolution: {integrity: sha512-9xWtRXkbGXPVFBRmuYuKt4DyOznmqYkfQVItnv+928pGmTNOcXBm7brqVhp6M7lxKIUowprNI1z/PLR3Riu0Lg==}
+  '@duffcloudservices/cms-angular@0.4.4':
+    resolution: {integrity: sha512-yKTwD9HuX2xR2sFAcAAtWbFZLzv6Vbe0DnabE3Zk8EHOv+qni4mUzDMofBCsp/hM5UAMeJeGTbsCF1hGH+TCWA==}
     hasBin: true
     peerDependencies:
       '@angular/common': ^17.0.0 || ^18.0.0 || ^19.0.0
       '@angular/core': ^17.0.0 || ^18.0.0 || ^19.0.0
       '@angular/platform-browser': ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@duffcloudservices/cms-core@0.1.1':
-    resolution: {integrity: sha512-sA9ycTstJkh11jj1vshY1jK/YCbJA9r6WR5FFrqNU8XyHR/cc/RCxM5cxxM8MdzVgLHSNG4PsYLDv36vBd8Qiw==}
+  '@duffcloudservices/cms-core@0.8.4':
+    resolution: {integrity: sha512-4WnO934g8VhhQjGc+IUB/ffmsC7OPylCP/T5Q50ts9ZiVqy4q+d7i1U8BjuBzWRLiVDyhO+RGPdE+qlyaRleBw==}
 
   '@esbuild/aix-ppc64@0.25.4':
     resolution: {integrity: sha512-1VCICWypeQKhVbE9oW/sJaAmjLxhVqacdkvPLEjwlttjfwENRSClS8EjBz0KzRyFSCPDIkuXW34Je/vk7zdB7Q==}
@@ -5187,14 +5187,14 @@ snapshots:
 
   '@discoveryjs/json-ext@0.6.3': {}
 
-  '@duffcloudservices/cms-angular@0.1.1(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@19.2.21(@angular/animations@19.2.21(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))':
+  '@duffcloudservices/cms-angular@0.4.4(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(@angular/platform-browser@19.2.21(@angular/animations@19.2.21(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))':
     dependencies:
       '@angular/common': 19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2)
       '@angular/core': 19.2.21(rxjs@7.8.2)(zone.js@0.14.10)
       '@angular/platform-browser': 19.2.21(@angular/animations@19.2.21(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10)))(@angular/common@19.2.21(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))(rxjs@7.8.2))(@angular/core@19.2.21(rxjs@7.8.2)(zone.js@0.14.10))
-      '@duffcloudservices/cms-core': 0.1.1
+      '@duffcloudservices/cms-core': 0.8.4
 
-  '@duffcloudservices/cms-core@0.1.1':
+  '@duffcloudservices/cms-core@0.8.4':
     dependencies:
       js-yaml: 4.1.1
 
