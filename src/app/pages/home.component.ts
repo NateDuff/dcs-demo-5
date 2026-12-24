@@ -27,7 +27,7 @@ function t(page: string, key: string, fallback: string): string {
       <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-orange-500/10 via-transparent to-transparent"></div>
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 animate-fade-in-down">
-          <span data-text-key="hero.title">{{ heroTitle }}</span> <span data-text-key="hero.highlight" class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-400">{{ heroHighlight }}</span>
+          <span data-text-key="hero.title">{{ heroTitle }}</span>&ngsp;<span data-text-key="hero.highlight" class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-red-400">{{ heroHighlight }}</span>
         </h1>
         <p data-text-key="hero.subtitle" class="text-xl text-zinc-300 mb-10 max-w-3xl mx-auto animate-fade-in-up delay-200">
           {{ heroSubtitle }}
