@@ -1,0 +1,8 @@
+# No version of another publisher's package is chosen before it has been public for a week (10080 minutes).
+# Checked when versions are chosen, NOT when a build installs the lock file (measured, 23 December 2026).
+# Urgent fix: name ONE package with ONE version here, with date and reason, on the lead's word; remove it after a week.
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - '@duffcloudservices/*'
+# No dependency may run install scripts.
+onlyBuiltDependencies: []
